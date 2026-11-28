@@ -1,10 +1,9 @@
-
 -- =================================
 -- SAHRUL SCRIPT LOADER
 -- Version: 1.0.0
 -- =================================
 
-local ScriptURL = "https://raw.githubusercontent.com/gag61127-web/my-lua-script/refs/heads/main/kocag.lua"
+local ScriptURL = "https://raw.githubusercontent.com/gag61127-web/my-lua-script/refs/heads/main/main.lua"
 
 print("[SAHRUL] Starting loader...")
 
